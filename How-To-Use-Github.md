@@ -41,6 +41,7 @@ The hidden local copy of the project files is stored in the git **staging area**
 The picture shows how changes are propagated between the central github repo, and your local files. For now ignore the red arrows (and the fact that some operations are starred), and focus on the blue arrows that represent typical workflow.
 
 
+
 Saving your changes - once you have useful new code - is a two-stage process as shown in the let-hand side of the picture:
 
 1. **Commit** to the local repo (your visible changes are saved to the staging files, with a Git tracking message). Git preserves every commit and can backtrack to any point in its history.
@@ -59,6 +60,7 @@ For simple use of Git that is all you need, but it can go wrong when multiple pe
 Suppose the central rep master branch initially has most recent Commit _C_, and Commit history: _C_ --> _B_ --> _A_.
 
 Two team members, David and Eddie, make respective Commits _D_ and _E_ on their local cloned copies:
+
 
 | repo  |  commit history  |
 |-----|----:|
