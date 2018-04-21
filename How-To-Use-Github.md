@@ -40,7 +40,8 @@ The hidden copy is not human editable and must never be touched by you directly.
 
 The hidden local copy of the project files is called the **staging copy**. Initially both it and your visible files will be identical to the remote repo. When you develop new code you change the local files, but the staging copy is unchanged.
 
-[image]
+![](Github%20workflow.jpg)
+
 
 
 Saving your changes - once you have useful new code - is a two-stage process:
