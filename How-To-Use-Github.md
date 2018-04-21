@@ -4,25 +4,30 @@
 
 Most of the Github guides on the web are either quick and purely operational - giving no insight into what is really happening - or very complex. This guide attempts to be operational while also giving insight.
 
-#### Cloning a Cloud Repo with write access
-
-The use case here is when you are part of a team using a Git (typically Github) central repo and have write access to the the repo. You are expected to push your own commits and manage merges yourself. This is the simplest Github use case, but not the usual one. For the usual open source case when you contribute without write access - and somone else pulls your commits - see the section below [contributing to a public Github project](#contributing-to-a-public-github-project).
-
 In the description below:
 
 * Highlighted action
 
-Represents a thing you need to do. Other text explains what is going on.
+Represents a thing you need to do. Other text explains what is going on and can (probably) be skipped if you just want to get going.
+
+
+#### Cloning a Cloud Repo with write access
+
+The use case here is when you are part of a team using a Git (typically Github) central repo and have write access to the the repo. You are expected to **Push** your own commits and manage merges yourself. This is the simplest Github use case, but not the usual one. For the usual open source case when you contribute without write access - and somone else **Pulls** your commits - see the section below [contributing to a public Github project](#contributing-to-a-public-github-project).
+
 
 * Before getting started download and install - for your platform - [github desktop](https://desktop.github.com/)
+* The description below operates on VisualRandomTestGen. Replace this by the name of your repo.
 
-Complete copies of project source files, with git history and control, are called git repositories (repos). In order to make contributions to a Github project the *minimum* you need is to **clone the Visual2 project repo** into a local git repo on your computer. Any local directory will do, for example your directory `C:/users/myid/github/Visual2`. 
+Complete copies of project source files, with git history and control, are called git repositories (repos). In order to make contributions to a Github project the *minimum* you need is to **clone the project VisualRandomTestGen repo** into a local git repo on your computer. Any local directory will do, for example your directory `C:/users/myid/github/VisualRandomTestGen`. 
 
 * Clone the Visual2 project from the remote repo home page https://github.com/ImperialCollegeLondon/Visual2 using the _Clone_ option from the *Clone or Download zip* button.
 
 You have now set up a **local repo** that is a copy of the remote repo and uses the remote repo code as its git origin:
 
 `C:/users/myid/github/Visual2`  ---origin---> https://github.com/ImperialCollegeLondon/Visual2
+
+[image]([[doc/github-workflow.jpg]])
 
 The local repo sets up in your filing system a downloaded copy of the files which can changed arbitrarily by you. However it contains (invisibly under the hidden `.git` subdirectory) all the necessary git tracking info. It is this info that makes the local copy itself a git repository.
 
