@@ -86,7 +86,7 @@ David now cannot Push to central, because that would lead to a Commit history wi
 * Push to central: both _E_ and _F_ will be pushed to the central repo creating a diamond-shaped commit history with Head _F_ as below. The commit is allowed because _F_ is a single common head.
 
 
-![](github-workflow-2.jpg)
+![](Github-workflow-2.jpg)
 
 
 ### Branches
