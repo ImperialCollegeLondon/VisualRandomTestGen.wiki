@@ -27,7 +27,7 @@ You have now set up a **local repo** that is a copy of the remote repo and uses 
 
 `C:/users/myid/github/Visual2`  ---origin---> https://github.com/ImperialCollegeLondon/Visual2
 
-[image]([[doc/github-workflow.jpg]])
+![](https://github.com/ImperialCollegeLondon/VisualRandomTestGen/blob/master/doc/Github%20workflow.jpg)
 
 The local repo sets up in your filing system a downloaded copy of the files which can changed arbitrarily by you. However it contains (invisibly under the hidden `.git` subdirectory) all the necessary git tracking info. It is this info that makes the local copy itself a git repository.
 
